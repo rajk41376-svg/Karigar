@@ -1,0 +1,23 @@
+/workspace/scratch/2aa7608b8d8d/build_shivansh/Shivansh_Trades/test_app.py:5: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient
+test_browser_setup_and_restart (test_app.PortalTest.test_browser_setup_and_restart) ... ok
+test_complete_workflow (test_app.PortalTest.test_complete_workflow) ... ok
+test_store_workflow (test_store.StoreTest.test_store_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.116s
+
+OK
+
+Actual Uvicorn HTTP smoke test: PASS
+- First-start setup link; submit and persist administrator password: PASS
+- Homepage /: HTTP 200
+- Product types /shop: HTTP 200
+- Search /catalog?q=M511110301: HTTP 200
+- Loyalty /karigar: HTTP 200
+- Registration /auth/register: HTTP 200
+- Tracking /orders/track: HTTP 200
+- Brand artwork /static/brand-poster.webp: HTTP 200
+- Test database was temporary; no actual customer records or outgoing API requests.
+- Browser visual rendering and Windows launcher execution were not tested in this Linux environment.
+- Live WhatsApp Cloud API, stock availability, payment and deployment were not tested/configured.
